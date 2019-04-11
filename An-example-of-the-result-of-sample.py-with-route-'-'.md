@@ -2,16 +2,16 @@
       HTTPServerRequest(protocol='http', host='raspberrypi.local:8888', method='GET', uri='/', version='HTTP/1.1', remote_ip='192.168.1.6')
     
 ## vars(request)
--      {'_finish_time': None,
-- '_start_time': 1554941545.331814,
-- 'arguments': {},
-- 'body': '',
-- 'body_arguments': {},
-- 'connection': <tornado.http1connection.HTTP1Connection object at 0x76407910>,
-- 'files': {},
-- 'headers': <tornado.httputil.HTTPHeaders object at 0x76407c10>,
-- 'host': 'raspberrypi.local:8888',
-- 'host_name': 'raspberrypi.local',
+      {'_finish_time': None,
+ '_start_time': 1554941545.331814,
+ 'arguments': {},
+ 'body': '',
+ 'body_arguments': {},
+ 'connection': <tornado.http1connection.HTTP1Connection object at 0x76407910>,
+ 'files': {},
+ 'headers': <tornado.httputil.HTTPHeaders object at 0x76407c10>,
+ 'host': 'raspberrypi.local:8888',
+ 'host_name': 'raspberrypi.local',
  'method': 'GET',
  'path': '/',
  'protocol': 'http',
@@ -22,10 +22,10 @@
  'uri': '/',
  'version': 'HTTP/1.1'}
     
-request.connection
+# request.connection
     <tornado.http1connection.HTTP1Connection object at 0x76407910>
     
-vars(request.connection)
+## vars(request.connection)
     {'_body_timeout': None,
  '_chunking_output': None,
  '_close_callback': <function null_wrapper at 0x76c27d30>,
